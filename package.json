@@ -1,0 +1,15 @@
+{
+  "name": "com.tohruthedragon.nameplate-preview",
+  "displayName": "Nameplate Preview",
+  "version": "1.0.0",
+  "unity": "2022.3",
+  "description": "Shows where the VRChat nameplate will appear above an avatar, and what pushes it up. Unofficial: not made or endorsed by VRChat.",
+  "dependencies": {
+    "com.unity.modules.animation": "1.0.0",
+    "com.unity.modules.imgui": "1.0.0",
+    "com.unity.modules.imageconversion": "1.0.0"
+  },
+  "author": {
+    "name": "TohruTheDragon"
+  }
+}

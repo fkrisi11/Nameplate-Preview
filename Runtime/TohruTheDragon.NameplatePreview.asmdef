@@ -1,0 +1,19 @@
+{
+    "name": "TohruTheDragon.NameplatePreview",
+    "references": [],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.vrchat.base",
+            "expression": "",
+            "define": "NAMEPLATE_PREVIEW_VRCSDK"
+        }
+    ],
+    "noEngineReferences": false
+}
